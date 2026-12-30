@@ -1,0 +1,34 @@
+citHeader("To cite DatabionicSwarmGPU and the underlying DBS method, use the following references.")
+
+bibentry(bibtype = "Manual",
+  title = "DatabionicSwarmGPU: Databionic Swarm Projection, Clustering and Classification with OpenCL",
+  author = c(person("Quirin", "Stier"), person("Michael", "Thrun")),
+  year = substr(meta$Date, 1, 4),
+  note = paste("R package version", meta$Version),
+  url = "https://github.com/Mthrun/DatabionicSwarmGPU"
+)
+
+bibentry(bibtype = "Article",
+  title = "Swarm Intelligence for Self-Organized Clustering",
+  author = c(person("Michael Christoph", "Thrun"), person("Alfred", "Ultsch")),
+  journal = "Artificial Intelligence",
+  volume = "290", pages = "103237", year = "2021",
+  doi = "10.1016/j.artint.2020.103237"
+)
+
+bibentry(bibtype = "Book",
+  title = "Projection-Based Clustering through Self-Organization and Swarm Intelligence",
+  author = c(person(given="Michael Christoph", family="Thrun")),
+  publisher = "Springer",
+  year = "2018",
+  doi = "10.1007/978-3-658-20540-9",
+   url = "https://doi.org/10.1007/978-3-658-20540-9",
+  textVersion =
+  paste(
+"Thrun, M. C. :",
+"Projection-Based Clustering through Self-Organization and Swarm Intelligence,",
+"Springer,",
+"Heidelberg,",
+"ISBN: 978-3658205393,",
+ "2018."
+))

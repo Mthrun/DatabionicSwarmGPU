@@ -1,0 +1,6 @@
+# Keep the package configuration scripts usable on Unix and in Rtools.
+configure text eol=lf
+cleanup text eol=lf
+configure.win text eol=lf
+cleanup.win text eol=lf
+*.rda binary

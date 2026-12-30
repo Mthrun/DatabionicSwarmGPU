@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use DatabionicSwarmGPU, please cite this software."
+type: software
+title: "DatabionicSwarmGPU: Databionic Swarm Projection, Clustering and Classification with OpenCL"
+version: "0.0.4"
+authors:
+  - family-names: Stier
+    given-names: Quirin
+    orcid: "https://orcid.org/0000-0002-7896-4737"
+  - family-names: Thrun
+    given-names: Michael
+    orcid: "https://orcid.org/0000-0001-9542-5543"
+repository-code: "https://github.com/Mthrun/DatabionicSwarmGPU"
+url: "https://www.deepbionics.org/"
+license-url: "https://github.com/Mthrun/DatabionicSwarmGPU/blob/main/LICENSE"

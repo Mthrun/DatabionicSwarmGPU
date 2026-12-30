@@ -1,0 +1,15 @@
+DatabionicSwarmGPU 0.0.4
+
+Documentation
+* Describe the projection, graph costs, validation split and two-stage voting.
+* Document the labeled and unlabeled training rows and all returned model fields.
+* Include examples for feature and distance inputs, grid conversion and map reuse.
+* Add installation instructions for OpenCL and software citation metadata.
+
+Classification
+* Export splitQuoted for stratified sampling. Adaptive prediction now uses the
+  same implementation locally, removing the dependency on Classifiers.
+
+Device discovery
+* Stop GetGPUInfo with an R error when OpenCL cannot supply a usable device.
+* Return a defined status for failed OpenCL discovery in the p-norm routine.

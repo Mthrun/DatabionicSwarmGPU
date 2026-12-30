@@ -1,0 +1,36 @@
+useDynLib("DatabionicSwarmGPU", .registration = TRUE)
+
+export("DBSclustering")
+export("DBS_Predict_AdaptedkNN")
+export("DBS_Train_kNN")
+export("DBS_Predict_kNN")
+export("DBS_Train_kNN_SemiSL")
+export("DBS_Predict_kNN_SemiSL")
+export("GetGPUInfo")
+export("plotSwarm")
+export("ProjectedPoints2Grid")
+export("Pswarm")
+export("setGridSize")
+export("ShortestPathsOCL")
+export("splitQuoted")
+
+
+importFrom(Rcpp, sourceCpp)
+#import(RcppParallel)
+importFrom(RcppParallel, defaultNumThreads, setThreadOptions)
+
+import(ABCanalysis)
+
+importFrom(BIDistances, DistanceMatrix)
+importFrom(DatabionicSwarm, UniquePoints, RelativeDifference)
+importFrom(FCPS, ClusterCount)
+
+importFrom(parallel, detectCores, makeCluster, parApply, parLapply, stopCluster)
+
+importFrom("graphics", "axis", "box", "par", "plot.new", "points", "title", "lines", "segments")
+importFrom("stats", "dist", "as.dist", "quantile", "hclust", "cutree", "order.dendrogram", "as.dendrogram", "sd")
+importFrom("utils", "setTxtProgressBar", "tail", "txtProgressBar")
+importFrom("deldir", "deldir")
+
+
+
